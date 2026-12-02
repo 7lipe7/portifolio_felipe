@@ -33,6 +33,16 @@ import dindin5 from "../assets/img_project/dindin/Captura de tela de 2026-08-04 
 import iphone1 from "../assets/img_project/iphone/Captura de tela de 2026-08-04 11-26-12.png";
 import iphone2 from "../assets/img_project/iphone/Captura de tela de 2026-08-04 11-26-22.png";
 
+import dw2_1 from "../assets/img_project/Dw2/Captura_de_tela_20261128_211854.png";
+import dw2_2 from "../assets/img_project/Dw2/Captura_de_tela_20261128_211906.png";
+import dw2_3 from "../assets/img_project/Dw2/Captura_de_tela_20261128_211945.png";
+import dw2_4 from "../assets/img_project/Dw2/Captura_de_tela_20261128_211957.png";
+import dw2_5 from "../assets/img_project/Dw2/Captura_de_tela_20261128_212007.png";
+import dw2_6 from "../assets/img_project/Dw2/Captura_de_tela_20261128_212110.png";
+import dw2_7 from "../assets/img_project/Dw2/Captura_de_tela_20261128_212119.png";
+import dw2_8 from "../assets/img_project/Dw2/Captura_de_tela_20261128_212126.png";
+import dw2_9 from "../assets/img_project/Dw2/Captura_de_tela_20261128_212131.png";
+
 import quizz from "../assets/img_project/quizz/Captura de tela de 2026-08-24 15-28-20.png";
 import quizz1 from "../assets/img_project/quizz/Captura de tela de 2026-08-24 15-30-15.png";
 import quizz2 from "../assets/img_project/quizz/Captura de tela de 2026-08-24 15-28-43.png";
@@ -52,18 +62,42 @@ import Url from "../assets/url.png"
 const PROJECTS = [
   {
 
-    name: "Lari Amigurumi – Sistema Full Stack",
-    description: "Aplicação web Full Stack desenvolvida para gerenciamento de produtos, conteúdos e encomendas de uma loja de amigurumis. Inclui painel administrativo com dashboard e visão de estoque, cadastro/edição/listagem de produtos com upload de imagem, produtos em destaque e gerenciamento de encomendas por status. Integração com banco de dados e APIs REST, interface responsiva e aplicação publicada na web. - Lari Amigurumi",
-    language: "React/Node.js/Supabase",
+    name: "Lari Amigurumi — Sistema Full Stack",
+    description: "Aplicação web Full Stack desenvolvida para gerenciamento de uma loja de amigurumis, com catálogo público e painel administrativo. Permite cadastrar, editar e listar produtos, realizar upload de imagens, gerenciar produtos em destaque, acompanhar estoque e administrar encomendas por status. Utiliza Supabase para autenticação, banco de dados PostgreSQL e armazenamento de imagens. Implementa controle de acesso por perfil, políticas de segurança RLS, proteção CSRF, Content Security Policy (CSP), sanitização de dados, rate limiting e registro seguro de eventos para auditoria. Interface responsiva e aplicação publicada em produção.",
+    language: "React 18 | JavaScript | Supabase | PostgreSQL | Vite",
     html_url: "https://lariamigurumi.com",
-    images: [lari1, lari2, lariAdmDashboard, lariAdmCadastro, lariAdmLista, lari3, lari4]
+    images: [
+      lari1,
+      lari2,
+      lariAdmDashboard,
+      lariAdmCadastro,
+      lariAdmLista,
+      lari3,
+      lari4
+    ]
   },
-{
-    name: "Amora Banho e Tosa",
-    description: "Sistema web para gerenciamento de pet shop, permitindo administrar clientes, pets, serviços e agendamentos. Desenvolvido com foco em organização, segurança e facilidade de uso.",
-    language: "PHP / MySQL / Bootstrap / Docker",
+
+
+  {
+    name: "Amora Banho e Tosa — Sistema de Gestão",
+    description: "Sistema web Full Stack desenvolvido como Projeto Integrador da FATEC para gerenciamento de um pet shop. Permite administrar clientes, pets, serviços e agendamentos, acompanhar o status dos atendimentos e consultar o histórico de alterações. Desenvolvido em PHP com arquitetura MVC, MySQL e PDO, utilizando JavaScript para interações dinâmicas na interface. Implementa autenticação por sessão, proteção CSRF, controle de tentativas de login contra ataques de força bruta e gerenciamento seguro de sessões. Ambiente de desenvolvimento containerizado com Docker.",
+    language: "PHP 8.4 | MySQL 8.4 | JavaScript | HTML5 | CSS3 | Docker",
     html_url: "https://github.com/7lipe7/PI_2_semestre",
-    images: [amoraBanhoEtosa1, amoraBanhoEtosa2, amoraBanhoEtosa3, amoraBanhoEtosa4, amoraBanhoEtosa5]
+    images: [
+      amoraBanhoEtosa1,
+      amoraBanhoEtosa2,
+      amoraBanhoEtosa3,
+      amoraBanhoEtosa4,
+      amoraBanhoEtosa5
+    ]
+  },
+
+  {
+    name: "Imobiliária Simplificada",
+    description: " Sistema web desenvolvido como projeto acadêmico da disciplina DW2, voltado ao gerenciamento e à consulta de imóveis disponíveis para venda e aluguel.A aplicação permite cadastrar, consultar, editar e excluir imóveis, gerenciar imagens e pesquisar propriedades utilizando filtros por localização, finalidade, tipo, quantidade de quartos e faixa de preço",
+    language: "PHP 8.3 /MySQL 8.0d/HTML5, CSS3 e JavaScript /Bootstrap 5.3 /Docker e Docker Compose/ViaCEP e Nominatim/ OpenStreetMap",
+    html_url: "https://github.com/7lipe7/imobiliaria-simplificada",
+    images: [dw2_1, dw2_2, dw2_3, dw2_4, dw2_5, dw2_6, dw2_7, dw2_8, dw2_9]
   },
   {
     name: "DinDin – Gestão Financeira",
@@ -110,6 +144,7 @@ const PROJECTS = [
     html_url: "https://form-multstep.vercel.app/",
     images: [form1, form2, form3]
   },
+  ,
   {
     name: "iPhone 13 – Página de Vendas",
     description: "Página de vendas do iPhone 13 desenvolvida com HTML, CSS e JavaScript. Permite aos usuários explorar os recursos e especificações do dispositivo, além de facilitar o processo de compra.",
@@ -121,10 +156,11 @@ const PROJECTS = [
 ]
 
 const FEATURED_PROJECT_NAMES = new Set([
-  "Lari Amigurumi – Sistema Full Stack",
-  "Amora Banho e Tosa",
+  "Lari Amigurumi — Sistema Full Stack",
+  "Amora Banho e Tosa — Sistema de Gestão",
   "DinDin – Gestão Financeira",
-  "Renata Bordados"
+  "Renata Bordados",
+  "Imobiliária Simplificada"
 ]);
 
 
@@ -138,18 +174,18 @@ function Repos() {
     setLightbox((prev) =>
       prev
         ? {
-            ...prev,
-            index: (prev.index - 1 + prev.images.length) % prev.images.length,
-          }
+          ...prev,
+          index: (prev.index - 1 + prev.images.length) % prev.images.length,
+        }
         : null
     );
   const goNext = () =>
     setLightbox((prev) =>
       prev
         ? {
-            ...prev,
-            index: (prev.index + 1) % prev.images.length,
-          }
+          ...prev,
+          index: (prev.index + 1) % prev.images.length,
+        }
         : null
     );
 

@@ -79,16 +79,16 @@
 
 .repo-card-header {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-start;
     gap: 12px;
 }
 
 .repo-card-header h3 {
+    margin: 0;
     font-size: 1.2rem;
     color: #fff;
     word-break: break-word;
-    flex: 1;
 }
 
 .repo-language {
@@ -98,7 +98,6 @@
     border-radius: 20px;
     font-size: 0.8rem;
     font-weight: 600;
-    white-space: nowrap;
 }
 
 
