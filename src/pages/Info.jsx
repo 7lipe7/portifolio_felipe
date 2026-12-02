@@ -13,6 +13,8 @@ import Ts from '../assets/Typescript_logo_2020.svg.webp'
 import git from '../assets/icons8-git-96.png'
 import postgresql from '../assets/icons8-postgreesql-96.png'
 import docker from '../assets/docker.png'
+import figma from '../assets/figma.png'
+
 
 
 
@@ -47,12 +49,17 @@ const Info = () => {
                   <img src={php} style={{ width: '50px', margin: '0 auto' }} alt="" />
                 </div>
 
+
+
+
               </div>
               <div className="box-btn">
                 <div className="fig">
                   <button type="button">mysql</button>
                   <img src={mySql} style={{ width: '50px', margin: '0 auto' }} alt="" />
                 </div>
+
+
 
               </div>
 
@@ -116,15 +123,19 @@ const Info = () => {
                 <div className="fig">
                   <button type="button">postgresql</button>
                   <img src={postgresql} style={{ width: '50px', margin: '0 auto' }} alt="" />
-
                 </div>
-
-              </div> <div className="box-btn">
+              </div>
+              <div className="box-btn">
+                <div className="fig">
+                  <button type="button">figma</button>
+                  <img src={figma} style={{ width: '50px', margin: '0 auto' }} alt="" />
+                </div>
+              </div>
+              <div className="box-btn">
                 <div className="fig">
                   <button type="button">docker</button>
                   <img src={docker} style={{ width: '50px', margin: '0 auto' }} alt="" />
                 </div>
-
               </div>
             </div>
           </div>
@@ -133,7 +144,7 @@ const Info = () => {
           <div className="text">
             <h2>Quem sou eu</h2>
             <p>
-Desenvolvedor Web em formação, com experiência prática no desenvolvimento de aplicações full stack, utilizando React para construção de interfaces e Node.js e PHP no desenvolvimento de APIs e funcionalidades de back-end.
+              Desenvolvedor Web em formação, com experiência prática no desenvolvimento de aplicações full stack, utilizando React para construção de interfaces e Node.js e PHP no desenvolvimento de APIs e funcionalidades de back-end.
             </p>
             <p>
               Ao longo dos meus projetos, desenvolvi funcionalidades como autenticação de usuários, integração com APIs REST e gerenciamento de dados, buscando soluções seguras, eficientes e bem estruturadas.
@@ -150,6 +161,7 @@ Desenvolvedor Web em formação, com experiência prática no desenvolvimento de
 
 
       </div>
+      
 
     </section>
   )
