@@ -48,11 +48,13 @@ import quizz1 from "../assets/img_project/quizz/Captura de tela de 2026-08-24 15
 import quizz2 from "../assets/img_project/quizz/Captura de tela de 2026-08-24 15-28-43.png";
 import quizz3 from "../assets/img_project/quizz/Captura de tela de 2026-08-24 15-28-36.png";
 
+import amoraBanhoEtosa from "../assets/img_project/Amorabanhoetosa/login.png";
 import amoraBanhoEtosa1 from "../assets/img_project/Amorabanhoetosa/Captura_de_tela_20261106_154331.png";
 import amoraBanhoEtosa2 from "../assets/img_project/Amorabanhoetosa/Captura_de_tela_20261106_154355.png";
 import amoraBanhoEtosa3 from "../assets/img_project/Amorabanhoetosa/Captura_de_tela_20261106_155031.png";
 import amoraBanhoEtosa5 from "../assets/img_project/Amorabanhoetosa/Captura_de_tela_20261106_160107.png";
 import amoraBanhoEtosa4 from "../assets/img_project/Amorabanhoetosa/Captura_de_tela_20261106_154438.png";
+
 
 
 
@@ -84,6 +86,7 @@ const PROJECTS = [
     language: "PHP 8.4 | MySQL 8.4 | JavaScript | HTML5 | CSS3 | Docker",
     html_url: "https://github.com/7lipe7/PI_2_semestre",
     images: [
+      amoraBanhoEtosa,
       amoraBanhoEtosa1,
       amoraBanhoEtosa2,
       amoraBanhoEtosa3,
