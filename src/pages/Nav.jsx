@@ -1,7 +1,4 @@
-import React, { useState } from 'react'
-import './style/Nav.css'
-
-import imgDowload from '../assets/icons8-baixar-32.png'
+import React, { useState, useEffect } from 'react'
 import cvFile from '../assets/Currículo Felipe Santana.pdf'
 
 const scrollToSection = (id) => {
@@ -12,43 +9,54 @@ const scrollToSection = (id) => {
 }
 
 const Nav = () => {
-    const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [isScrolled, setIsScrolled] = useState(false)
 
-    const toggleMenu = () => {
-        setIsMenuOpen(!isMenuOpen)
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 20)
     }
+    window.addEventListener('scroll', handleScroll)
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
 
-    const handleNavClick = (id) => {
-        scrollToSection(id)
-        setIsMenuOpen(false)
-    }
+  const toggleMenu = () => {
+    setIsMenuOpen(!isMenuOpen)
+  }
 
-    return (
-        <nav>
-            <div className="top">
-                <h2>felipe</h2>
-<button 
-                    type="button"
-                    className={`hamburger ${isMenuOpen ? 'open' : ''}`}
-                    onClick={toggleMenu}
-                    aria-label="Menu"
-                >
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-                <div className={`btn-info ${isMenuOpen ? 'show' : ''}`}>
-<button type="button" onClick={() => handleNavClick('sobre')}>sobre</button>
-                    <button type="button" onClick={() => handleNavClick('habilidades')}>habilidades</button>
-                    <button type="button" onClick={() => handleNavClick('projetos')}>projetos</button>
-                    <button type="button" onClick={() => handleNavClick('contato')}>contato</button>
-                </div>
-                <a href={cvFile} download className={`cv-link ${isMenuOpen ? 'show' : ''}`}>
-<button type="button" id='Cv-download'><img src={imgDowload} alt="download" style={{width:'18px',height:'18px', marginRight:'5px'}} /> baixar cv</button>
-                </a>
-            </div>
-        </nav>
-    )
+  const handleNavClick = (id) => {
+    scrollToSection(id)
+    setIsMenuOpen(false)
+  }
+
+  return (
+    <header className={`site-header ${isScrolled ? 'is-scrolled' : ''}`}>
+      <div className="brand">
+        felipe<span>Santana</span>
+      </div>
+
+      <nav className={`nav-menu ${isMenuOpen ? 'nav-open' : ''}`}>
+        <a href="#sobre" onClick={() => handleNavClick('sobre')}>Sobre</a>
+        <a href="#habilidades" onClick={() => handleNavClick('habilidades')}>Habilidades</a>
+        <a href="#projetos" onClick={() => handleNavClick('projetos')}>Projetos</a>
+        <a href="#contato" onClick={() => handleNavClick('contato')}>Contato</a>
+      </nav>
+
+      <div className="header-cta" onClick={() => scrollToSection('contato')}>
+        Fale comigo
+      </div>
+
+      <button
+        className="menu-button"
+        onClick={toggleMenu}
+        aria-label="Abrir menu"
+        aria-expanded={isMenuOpen}
+      >
+        <span style={{ display: 'block', width: 24, height: 2, background: '#172019', marginBottom: 5, borderRadius: 2 }} />
+        <span style={{ display: 'block', width: 24, height: 2, background: '#172019', borderRadius: 2 }} />
+      </button>
+    </header>
+  )
 }
 
 export default Nav
