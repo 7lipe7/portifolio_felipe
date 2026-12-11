@@ -85,7 +85,7 @@ const Sobre = () => {
           </div>
 
           <div className="hero-socials">
-            <span>siga</span>
+        
             <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <img src={gitHub} alt="GitHub" className="social-github-hero" />
             </a>
@@ -140,30 +140,6 @@ const Sobre = () => {
                 <span>Projetos entregues</span>
               </div>
             </div>
-          </div>
-
-          <div className="about-visual">
-            <div className="social-info">
-              <div className="box_info">
-                <p>LinkedIn</p>
-                <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer">
-                  <button type="button" className="contact">
-                    <img src={linkedin} alt="LinkedIn" className="social-icon" />
-                  </button>
-                </a>
-              </div>
-              <div className="box_info">
-                <p>GitHub</p>
-                <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer">
-                  <button type="button" className="contact">
-                    <img src={gitHub} alt="GitHub" className="social-icon" />
-                  </button>
-                </a>
-              </div>
-            </div>
-            <a href={cvFile} download className="button button-primary download-cv">
-              Baixar currículo
-            </a>
           </div>
         </div>
       </section>
