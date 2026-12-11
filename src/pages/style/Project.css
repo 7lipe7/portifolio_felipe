@@ -38,9 +38,9 @@
 }
 
 .projects-toggle {
-    color: white;
-    background: linear-gradient(orange);
-    border: 1px solid orange;
+    color: rgb(0, 0, 0);
+    background: var(--lime);
+    border: 1px solid  var(--lime);
     border-radius: 8px;
     padding: 12px 24px;
     font: inherit;

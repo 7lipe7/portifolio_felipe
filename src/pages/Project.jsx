@@ -204,7 +204,7 @@ const Repos = () => {
                   aria-label="Abrir projeto"
                   onClick={() => openLightbox(project.images, 0)}
                 >
-                  →
+                  ir 
                 </button>
               </div>
 
