@@ -372,7 +372,7 @@ h1 em,
   background: var(--lime);
   padding: 14px 18px;
   transform: rotate(-1.5deg);
-  box-shadow: 0 10px 30px rgba(23, 32, 25, 0.18);
+  box-shadow: 0 10px 30px rgba(101, 101, 101, 0.18);
 }
 
 .portrait-label span {
