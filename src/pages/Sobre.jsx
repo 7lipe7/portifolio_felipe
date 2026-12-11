@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import Typed from 'typed.js'
 import perfil from '../assets/pessoal.jpg'
 import gitHub from '../assets/icons8-github-96.png'
@@ -13,8 +13,13 @@ const scrollToSection = (id) => {
   }
 }
 
+const skillsRotativo = ['React', 'Node.js', 'PHP', 'TypeScript', 'JavaScript', 'MySQL', 'Git', 'Docker']
+
 const Sobre = () => {
   const typedRef = useRef(null)
+  const [skillOne, setSkillOne] = useState(skillsRotativo[0])
+  const [skillTwo, setSkillTwo] = useState(skillsRotativo[1])
+  const [animating, setAnimating] = useState(false)
 
   useEffect(() => {
     const typed = new Typed(typedRef.current, {
@@ -43,8 +48,24 @@ const Sobre = () => {
       cursorChar: '|',
     })
 
+    const interval = setInterval(() => {
+      setAnimating(true)
+      setTimeout(() => {
+        setSkillOne(prev => {
+          const i = skillsRotativo.indexOf(prev)
+          return skillsRotativo[(i + 1) % skillsRotativo.length]
+        })
+        setSkillTwo(prev => {
+          const i = skillsRotativo.indexOf(prev)
+          return skillsRotativo[(i + 2) % skillsRotativo.length]
+        })
+        setAnimating(false)
+      }, 500)
+    }, 3000)
+
     return () => {
       typed.destroy()
+      clearInterval(interval)
     }
   }, [])
 
@@ -102,11 +123,11 @@ const Sobre = () => {
             <span>Felipe Santana</span>
             <strong>Desenvolvedor</strong>
           </div>
-          <div className="code-chip chip-one">
-            <span>&lt;/&gt;</span>React
+          <div className={`code-chip chip-one ${animating ? 'chip-fade-out' : 'chip-fade-in'}`}>
+            <span>&lt;/&gt;</span>{skillOne}
           </div>
-          <div className="code-chip chip-two">
-            <span>&lt;/&gt;</span>Node.js
+          <div className={`code-chip chip-two ${animating ? 'chip-fade-out' : 'chip-fade-in'}`}>
+            <span>&lt;/&gt;</span>{skillTwo}
           </div>
         </div>
       </section>

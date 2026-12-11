@@ -13,6 +13,7 @@ import git from '../assets/icons8-git-96.png'
 import postgresql from '../assets/icons8-postgreesql-96.png'
 import docker from '../assets/docker.png'
 import figma from '../assets/figma.png'
+import '../pages/style/Info.css'
 
 const Info = () => {
   const habilidades = [
@@ -48,6 +49,7 @@ const Info = () => {
       <div className="skills-list">
         {habilidades.map((skill) => (
           <div key={skill.nome}>
+            <img src={skill.img} alt={skill.nome} />
             {skill.nome}
             <span>Stack</span>
           </div>

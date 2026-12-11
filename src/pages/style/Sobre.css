@@ -282,8 +282,39 @@ button.contact img {
     width: fit-content;
     color: black;
     background-color:var(--paper);
-
 }
 .hero-socials{
     margin-left: 5px;
+}
+
+.chip-fade-in {
+    animation: chipFadeIn 0.5s ease forwards;
+    opacity: 1;
+}
+
+.chip-fade-out {
+    animation: chipFadeOut 0.5s ease forwards;
+    opacity: 0;
+}
+
+@keyframes chipFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes chipFadeOut {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
 }

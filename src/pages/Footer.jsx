@@ -74,7 +74,7 @@ const Footer = () => {
 
       <footer>
         <p>
-          © 2026 Felipe Santana Lopes. Desenvolvido com 💚 e Manrope.
+          © 2026 Felipe Santana Lopes
         </p>
 
         <div>
