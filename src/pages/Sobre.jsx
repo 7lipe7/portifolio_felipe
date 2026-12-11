@@ -85,10 +85,10 @@ const Sobre = () => {
           <div className="hero-socials">
             <span>siga</span>
             <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <img src={gitHub} alt="GitHub" style={{ width: 18, height: 18 }} />
+              <img src={gitHub} alt="GitHub" style={{ width: 38, height: 38 , background:"black" , borderRadius:50}} />
             </a>
             <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <img src={linkedin} alt="LinkedIn" style={{ width: 18, height: 18 }} />
+              <img src={linkedin} alt="LinkedIn" style={{ width: 38, height: 38 , background:"#0c66c2" , borderRadius:30 }} />
             </a>
           </div>
         </div>

@@ -302,6 +302,7 @@ h1 em,
   align-items: center;
   gap: 13px;
   margin-top: 42px;
+  
 }
 
 .hero-socials > span {
@@ -310,6 +311,7 @@ h1 em,
   text-transform: uppercase;
   letter-spacing: 0.1em;
   margin-right: 3px;
+  
 }
 
 .hero-socials a {
@@ -337,7 +339,7 @@ h1 em,
 
 .portrait-frame {
   position: relative;
-  background: #d9ded4;
+  background: #000000;
   padding: 18px;
   transform: rotate(1.5deg);
   box-shadow: 0 30px 70px rgba(23, 32, 25, 0.15);

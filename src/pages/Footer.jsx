@@ -78,10 +78,10 @@ const Footer = () => {
 
         <div>
           <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" title="GitHub">
-            <img src={githubIcon} alt="GitHub" style={{ width: 20, height: 20, filter: 'invert(1)' }} />
+            <img src={githubIcon} alt="GitHub" style={{ width: 20, height: 20 }} />
           </a>
           <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-            <img src={linkedinIcon} alt="LinkedIn" style={{ width: 20, height: 20, filter: 'invert(1)' }} />
+            <img src={linkedinIcon} alt="LinkedIn" style={{ width: 20, height: 20 }} />
           </a>
         </div>
       </footer>
