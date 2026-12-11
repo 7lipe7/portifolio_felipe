@@ -105,10 +105,9 @@ body {
 
 button:hover {
     cursor: pointer;
-    background: linear-gradient( orange);
     border: none;
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(255, 0, 0, 0.364);
+    box-shadow: 5px 20px 20px rgba(72, 196, 5, 0.678);
     transition: 0.3s;
 }
 
@@ -281,6 +280,9 @@ button.contact img {
 .download-cv {
     margin-top: 30;
     width: fit-content;
+    color: black;
+    background-color:var(--paper);
+
 }
 .hero-socials{
     margin-left: 5px;

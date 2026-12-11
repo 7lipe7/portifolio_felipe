@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import '../pages/style/Nav.css'
+import cvFile from '../assets/Currículo Felipe Santana.pdf'
 
 const scrollToSection = (id) => {
   const element = document.getElementById(id)
@@ -40,6 +41,8 @@ const Nav = () => {
         <a href="#habilidades" onClick={() => handleNavClick('habilidades')}>Habilidades</a>
         <a href="#projetos" onClick={() => handleNavClick('projetos')}>Projetos</a>
         <a href="#contato" onClick={() => handleNavClick('contato')}>Contato</a>
+        <a href={cvFile} download className="nav-cv">Baixar currículo</a>
+
       </nav>
 
       <div className="header-cta" onClick={() => scrollToSection('contato')}>

@@ -3,7 +3,6 @@ import Typed from 'typed.js'
 import perfil from '../assets/pessoal.jpg'
 import gitHub from '../assets/icons8-github-96.png'
 import linkedin from '../assets/icons8-linkedin-96.png'
-import cvFile from '../assets/Currículo Felipe Santana.pdf'
 import '../pages/style/Sobre.css'
 
 
