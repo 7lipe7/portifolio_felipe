@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import cvFile from '../assets/Currículo Felipe Santana.pdf'
+import '../pages/style/Nav.css'
 
 const scrollToSection = (id) => {
   const element = document.getElementById(id)
@@ -52,8 +52,8 @@ const Nav = () => {
         aria-label="Abrir menu"
         aria-expanded={isMenuOpen}
       >
-        <span style={{ display: 'block', width: 24, height: 2, background: '#172019', marginBottom: 5, borderRadius: 2 }} />
-        <span style={{ display: 'block', width: 24, height: 2, background: '#172019', borderRadius: 2 }} />
+        <span className="menu-line menu-line-top" />
+        <span className="menu-line" />
       </button>
     </header>
   )

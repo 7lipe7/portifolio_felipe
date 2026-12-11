@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import Lightbox from '../components/Lightbox'
+import '../pages/style/Project.css'
 
 import lari1 from '../assets/img_project/lari/Captura de tela de 2026-08-04 11-16-39.png'
 import lari2 from '../assets/img_project/lari/Captura de tela de 2026-08-04 11-16-53.png'
@@ -194,7 +195,7 @@ const Repos = () => {
                     alt={`${project.name} - capa`}
                     loading="lazy"
                     onClick={() => openLightbox(project.images, 0)}
-                    style={{ cursor: 'zoom-in' }}
+                    className="project-img-zoom"
                   />
                 )}
                 <button

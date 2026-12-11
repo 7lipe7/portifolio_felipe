@@ -606,9 +606,6 @@ h1 em,
   transform: rotate(8deg);
 }
 
-.project-card:nth-child(even) .project-image {
-  /* mantém o desalinhamento visual */
-}
 
 .project-info {
   display: grid;

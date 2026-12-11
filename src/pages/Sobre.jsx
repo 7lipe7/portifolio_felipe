@@ -4,6 +4,8 @@ import perfil from '../assets/pessoal.jpg'
 import gitHub from '../assets/icons8-github-96.png'
 import linkedin from '../assets/icons8-linkedin-96.png'
 import cvFile from '../assets/Currículo Felipe Santana.pdf'
+import '../pages/style/Sobre.css'
+
 
 const scrollToSection = (id) => {
   const element = document.getElementById(id)
@@ -85,10 +87,10 @@ const Sobre = () => {
           <div className="hero-socials">
             <span>siga</span>
             <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <img src={gitHub} alt="GitHub" style={{ width: 38, height: 38 , background:"black" , borderRadius:50}} />
+              <img src={gitHub} alt="GitHub" className="social-github-hero" />
             </a>
             <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <img src={linkedin} alt="LinkedIn" style={{ width: 38, height: 38 , background:"#0c66c2" , borderRadius:30 }} />
+              <img src={linkedin} alt="LinkedIn" className="social-linkedin-hero" />
             </a>
           </div>
         </div>
@@ -141,25 +143,25 @@ const Sobre = () => {
           </div>
 
           <div className="about-visual">
-            <div className="social-info" style={{ display: 'flex', gap: 20, justifyContent: 'center', marginTop: 30 }}>
-              <div className="box">
+            <div className="social-info">
+              <div className="box_info">
                 <p>LinkedIn</p>
                 <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer">
                   <button type="button" className="contact">
-                    <img src={linkedin} alt="LinkedIn" style={{ width: 30, height: 30 }} />
+                    <img src={linkedin} alt="LinkedIn" className="social-icon" />
                   </button>
                 </a>
               </div>
-              <div className="box">
+              <div className="box_info">
                 <p>GitHub</p>
                 <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer">
                   <button type="button" className="contact">
-                    <img src={gitHub} alt="GitHub" style={{ width: 30, height: 30 }} />
+                    <img src={gitHub} alt="GitHub" className="social-icon" />
                   </button>
                 </a>
               </div>
             </div>
-            <a href={cvFile} download className="button button-primary" style={{ marginTop: 30, width: 'fit-content' }}>
+            <a href={cvFile} download className="button button-primary download-cv">
               Baixar currículo
             </a>
           </div>

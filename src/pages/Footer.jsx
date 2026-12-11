@@ -3,6 +3,7 @@ import emailjs from '@emailjs/browser'
 
 import githubIcon from '../assets/icons8-github-96.png'
 import linkedinIcon from '../assets/icons8-linkedin-96.png'
+import '../pages/style/footer.css'
 
 const Footer = () => {
   const formRef = useRef()
@@ -78,79 +79,69 @@ const Footer = () => {
 
         <div>
           <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" title="GitHub">
-            <img src={githubIcon} alt="GitHub" style={{ width: 20, height: 20 }} />
+            <img src={githubIcon} alt="GitHub" className="footer-social-img" />
           </a>
           <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-            <img src={linkedinIcon} alt="LinkedIn" style={{ width: 20, height: 20 }} />
+            <img src={linkedinIcon} alt="LinkedIn" className="footer-social-img" />
           </a>
         </div>
       </footer>
 
-      <section className="contact-form-section" id="form-contato" style={{ padding: '60px 24px 100px', maxWidth: '1192px', margin: '0 auto' }}>
-        <div className="contact-inner" style={{ padding: '60px 8%', textAlign: 'center', maxWidth: '700px', margin: '0 auto' }}>
+      <section className="contact-form-section" id="form-contato">
+        <div className="contact-inner contact-form-inner">
           <span className="eyebrow light">
             <span /> Formulário
           </span>
-          <h2 style={{ fontSize: 'clamp(32px, 5vw, 48px)', marginBottom: 20 }}>Envie uma mensagem</h2>
+          <h2>Envie uma mensagem</h2>
 
-          <form ref={formRef} onSubmit={sendEmail} className="contact-form" style={{ display: 'flex', flexDirection: 'column', gap: 16, textAlign: 'left' }}>
-            <div className="form-group" style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-              <label htmlFor="user_name" style={{ fontWeight: 600, fontSize: 14, color: '#43513f' }}>Nome</label>
+          <form ref={formRef} onSubmit={sendEmail} className="contact-form">
+            <div className="form-group">
+              <label htmlFor="user_name">Nome</label>
               <input
                 type="text"
                 id="user_name"
                 name="user_name"
                 placeholder="Seu nome"
                 required
-                style={{ width: '100%', padding: '12px 16px', border: `1px solid rgba(23,32,25,0.28)`, borderRadius: 6, fontFamily: 'inherit', fontSize: 15, background: '#fff' }}
+                className="form-input"
               />
             </div>
 
-            <div className="form-group" style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-              <label htmlFor="user_email" style={{ fontWeight: 600, fontSize: 14, color: '#43513f' }}>E-mail</label>
+            <div className="form-group">
+              <label htmlFor="user_email">E-mail</label>
               <input
                 type="email"
                 id="user_email"
                 name="user_email"
                 placeholder="seu@email.com"
                 required
-                style={{ width: '100%', padding: '12px 16px', border: `1px solid rgba(23,32,25,0.28)`, borderRadius: 6, fontFamily: 'inherit', fontSize: 15, background: '#fff' }}
+                className="form-input"
               />
             </div>
 
-            <div className="form-group" style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-              <label htmlFor="message" style={{ fontWeight: 600, fontSize: 14, color: '#43513f' }}>Mensagem</label>
+            <div className="form-group">
+              <label htmlFor="message">Mensagem</label>
               <textarea
                 id="message"
                 name="message"
                 placeholder="Conte-me sobre seu projeto..."
                 required
                 rows={5}
-                style={{ width: '100%', padding: '12px 16px', border: `1px solid rgba(23,32,25,0.28)`, borderRadius: 6, fontFamily: 'inherit', fontSize: 15, background: '#fff', resize: 'vertical' }}
+                className="form-textarea"
               />
             </div>
 
             <button
               type="submit"
-              className="contact-button"
+              className="contact-button submit-btn"
               disabled={loading}
-              style={{ alignSelf: 'flex-start', padding: '14px 32px' }}
             >
               {loading ? 'Enviando...' : 'Enviar mensagem'}
             </button>
 
             {status.message && (
               <div
-                className={`form-status ${status.type}`}
-                style={{
-                  marginTop: 10,
-                  padding: 12,
-                  borderRadius: 6,
-                  fontSize: 14,
-                  background: status.type === 'success' ? 'rgba(102,128,32,0.1)' : 'rgba(23,32,25,0.1)',
-                  color: status.type === 'success' ? '#668020' : '#172019',
-                  border: `1px solid ${status.type === 'success' ? '#668020' : '#172019'}`,
-                }}
+                className={`form-status ${status.type === 'success' ? 'form-status-success' : 'form-status-error'}`}
               >
                 {status.message}
               </div>

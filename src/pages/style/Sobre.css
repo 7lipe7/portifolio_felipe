@@ -250,3 +250,34 @@ button.contact img {
         margin-bottom: 1px;
     }
 }
+
+.social-info {
+    display: flex;
+    gap: 20;
+    justify-content: center;
+    margin-top: 30;
+}
+
+.social-icon {
+    width: 30px;
+    height: 30px;
+}
+
+.social-linkedin-hero {
+    width: 38px;
+    height: 38px;
+    background: #0c66c2;
+    border-radius: 30;
+}
+
+.social-github-hero {
+    width: 38px;
+    height: 38px;
+    background: black;
+    border-radius: 50;
+}
+
+.download-cv {
+    margin-top: 30;
+    width: fit-content;
+}

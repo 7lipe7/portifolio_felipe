@@ -46,7 +46,7 @@ const Info = () => {
       </div>
 
       <div className="skills-list">
-        {habilidades.map((skill, i) => (
+        {habilidades.map((skill) => (
           <div key={skill.nome}>
             {skill.nome}
             <span>Stack</span>
