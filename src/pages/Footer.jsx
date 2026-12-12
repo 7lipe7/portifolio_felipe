@@ -72,23 +72,8 @@ const Footer = () => {
         </div>
       </section>
 
-      <footer>
-        <p>
-          © 2026 Felipe Santana Lopes
-        </p>
-
-        <div>
-          <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" title="GitHub">
-            <img src={githubIcon} alt="GitHub" className="footer-social-img" />
-          </a>
-          <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-            <img src={linkedinIcon} alt="LinkedIn" className="footer-social-img" />
-          </a>
-        </div>
-      </footer>
-
       <section className="contact-form-section" id="form-contato">
-        <div className="contact-inner contact-form-inner">
+        <div className="contact-form-inner">
           <span className="eyebrow light">
             <span /> Formulário
           </span>
@@ -149,6 +134,40 @@ const Footer = () => {
           </form>
         </div>
       </section>
+
+      <footer>
+        <div className="footer-content">
+          <div className="footer-brand">
+            <p className="footer-copy">
+              © 2026 Felipe Santana Lopes. Desenvolvido com 💚 e Manrope.
+            </p>
+            <div className="footer-social">
+              <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" title="GitHub" className="footer-social-link">
+                <img src={githubIcon} alt="GitHub" className="footer-social-img" />
+              </a>
+              <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer" title="LinkedIn" className="footer-social-link">
+                <img src={linkedinIcon} alt="LinkedIn" className="footer-social-img" />
+              </a>
+            </div>
+          </div>
+
+          <div className="footer-links">
+            <div className="footer-link-group">
+              <span className="footer-link-title">Navegação</span>
+              <a href="#inicio">Início</a>
+              <a href="#sobre">Sobre</a>
+              <a href="#habilidades">Habilidades</a>
+              <a href="#projetos">Projetos</a>
+            </div>
+            <div className="footer-link-group">
+              <span className="footer-link-title">Contato</span>
+              <a href="mailto:felipe@example.com">E-mail</a>
+              <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </footer>
     </>
   )
 }
