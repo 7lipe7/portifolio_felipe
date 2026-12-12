@@ -139,7 +139,7 @@ const Footer = () => {
         <div className="footer-content">
           <div className="footer-brand">
             <p className="footer-copy">
-              © 2026 Felipe Santana Lopes. Desenvolvido com 💚 e Manrope.
+              © 2026 Felipe Santana Lopes.
             </p>
             <div className="footer-social">
               <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" title="GitHub" className="footer-social-link">
@@ -162,7 +162,7 @@ const Footer = () => {
             <div className="footer-link-group">
               <span className="footer-link-title">Contato</span>
               <a href="mailto:felipe@example.com">E-mail</a>
-              <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" >GitHub</a>
               <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
           </div>
