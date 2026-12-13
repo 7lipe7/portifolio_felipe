@@ -3,6 +3,7 @@
   padding: 60px 24px 100px;
   max-width: 1192px;
   margin: 0 auto;
+  width: 100%;
 }
 
 .contact-form-inner {
@@ -10,6 +11,7 @@
   text-align: center;
   max-width: 700px;
   margin: 0 auto;
+  width: 100%;
 }
 
 .contact-form-section h2 {
@@ -22,6 +24,7 @@
   flex-direction: column;
   gap: 16px;
   text-align: left;
+  min-width: 0;
 }
 
 .form-group {
@@ -176,6 +179,14 @@ footer {
 
 /* ================== RESPONSIVO ================== */
 @media (max-width: 768px) {
+  .contact-form-section {
+    padding: 48px 16px 70px;
+  }
+
+  .contact-form-inner {
+    padding: 0;
+  }
+
   footer {
     grid-template-columns: 1fr;
     gap: 24px;

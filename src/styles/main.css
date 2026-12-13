@@ -13,6 +13,12 @@
   --accent: #19231c;
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 html {
   scroll-behavior: smooth;
   overflow-x: hidden;
@@ -22,6 +28,8 @@ body {
   color: var(--ink);
   margin: 0;
   padding: 0;
+  min-width: 0;
+  overflow-x: hidden;
 }
 a {
   color: inherit;
@@ -43,7 +51,8 @@ button {
 
 .site-shell {
   min-height: 100vh;
-  overflow: visible;
+  width: 100%;
+  overflow-x: hidden;
 }
 
 .site-header {
@@ -141,6 +150,7 @@ button {
   grid-template-columns: 1.08fr 0.92fr;
   align-items: center;
   gap: 70px;
+  overflow: hidden;
 }
 
 .hero-glow {
@@ -158,6 +168,7 @@ button {
 .hero-copy {
   position: relative;
   z-index: 1;
+  min-width: 0;
 }
 
 .eyebrow {
@@ -335,6 +346,7 @@ h1 em,
   width: 100%;
   max-width: 470px;
   justify-self: end;
+  min-width: 0;
 }
 
 .portrait-frame {
@@ -879,9 +891,17 @@ footer a:hover {
   .hero {
     padding: 115px 20px 70px;
     min-height: auto;
+    gap: 58px;
+  }
+  .hero-glow {
+    width: 360px;
+    height: 360px;
+    right: -210px;
+    top: 180px;
   }
   .hero h1 {
-    font-size: 47px;
+    font-size: clamp(38px, 11vw, 47px);
+    overflow-wrap: anywhere;
   }
   .hero-copy > p {
     font-size: 15px;
@@ -896,6 +916,7 @@ footer a:hover {
   .hero-visual {
     width: calc(100% - 34px);
     margin-left: 12px;
+    max-width: 340px;
   }
   .portrait-frame {
     padding: 12px;
@@ -903,6 +924,7 @@ footer a:hover {
   .portrait-label {
     left: -18px;
     bottom: 20px;
+    max-width: calc(100% - 10px);
   }
   .chip-one {
     right: -10px;
@@ -945,7 +967,7 @@ footer a:hover {
   }
   .project-image {
     padding: 18px 18px 0;
-    min-height: 230px;
+    min-height: 0;
   }
   .project-info {
     grid-template-columns: 28px 1fr;
