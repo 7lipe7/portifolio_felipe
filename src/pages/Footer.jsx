@@ -74,9 +74,8 @@ const Footer = () => {
 
       <section className="contact-form-section" id="form-contato">
         <div className="contact-form-inner">
-          <span className="eyebrow light">
-            <span /> Formulário
-          </span>
+        
+          
           <h2>Envie uma mensagem</h2>
 
           <form ref={formRef} onSubmit={sendEmail} className="contact-form">
