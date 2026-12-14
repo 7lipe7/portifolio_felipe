@@ -202,7 +202,7 @@ const Repos = () => {
                   type="button"
                   className="open-project"
                   aria-label="Abrir projeto"
-                  onClick={() => openLightbox(project.images, 0)}
+                  onClick={() => window.open(project.html_url, '_blank', 'noopener,noreferrer')}
                 >
                   ir 
                 </button>
