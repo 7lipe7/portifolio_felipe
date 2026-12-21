@@ -55,7 +55,20 @@ import amoraBanhoEtosa4 from '../assets/img_project/Amorabanhoetosa/Captura_de_t
 
 import Url from '../assets/url.png'
 
+import veranto1 from '../assets/img_project/veranto/Captura_de_tela_20261221_142135.png'
+import veranto2 from '../assets/img_project/veranto/Captura_de_tela_20261221_142150.png'
+import veranto3 from '../assets/img_project/veranto/Captura_de_tela_20261221_142215.png'
+import veranto4 from '../assets/img_project/veranto/Captura_de_tela_20261221_142233.png'
+import veranto5 from '../assets/img_project/veranto/Captura_de_tela_20261221_142249.png'
+
 const PROJECTS = [
+  {
+    name: 'veranto — Paisagismo Visual (PWA)',
+    description: 'Plataforma web de paisagismo que permite criar projetos visuais a partir de fotografias reais de jardins, quintais, fachadas e varandas. Editor interativo no qual o usuário adiciona, arrasta, redimensiona, gira, duplica e exclui plantas e elementos decorativos sobre a foto. Desenvolvido como PWA instalável, com edição offline, salvamento automático em IndexedDB, sincronização na nuvem com Supabase e exportação da composição como imagem PNG.',
+    language: 'React 19 | TypeScript | Vite | React Konva | Zustand | Supabase | PWA',
+    html_url: 'https://github.com/7lipe7/portifolio_felipe',
+    images: [veranto1, veranto2, veranto3, veranto4, veranto5],
+  },
   {
     name: 'Lari Amigurumi — Sistema Full Stack',
     description: 'Aplicação web Full Stack desenvolvida para gerenciamento de uma loja de amigurumis, com catálogo público e painel administrativo. Permite cadastrar, editar e listar produtos, realizar upload de imagens, gerenciar produtos em destaque, acompanhar estoque e administrar encomendas por status. Utiliza Supabase para autenticação, banco de dados PostgreSQL e armazenamento de imagens. Implementa controle de acesso por perfil, políticas de segurança RLS, proteção CSRF, Content Security Policy (CSP), sanitização de dados, rate limiting e registro seguro de eventos para auditoria. Interface responsiva e aplicação publicada em produção.',
@@ -131,6 +144,7 @@ const PROJECTS = [
 const FEATURED_PROJECT_NAMES = new Set([
   'Lari Amigurumi — Sistema Full Stack',
   'Amora Banho e Tosa — Sistema de Gestão',
+  'veranto — Paisagismo Visual (PWA)',
   'DinDin – Gestão Financeira',
   'Renata Bordados',
   'Imobiliária Simplificada',
