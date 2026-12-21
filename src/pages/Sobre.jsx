@@ -25,6 +25,14 @@ const Sobre = () => {
     const typed = new Typed(typedRef.current, {
       strings: [
 
+        // Engenharia de software e resolução de problemas
+        'Depuração e análise de código',
+        'Identificação e correção de bugs',
+        'Investigação e resolução de problemas técnicos',
+        'Análise e otimização de código',
+        'Escrevendo código organizado e reutilizável',
+        'Aplicando boas práticas de programação',
+
         // Identidade profissional
         'Desenvolvedor Web em formação',
         'Estudante de Desenvolvimento de Software',
@@ -55,13 +63,7 @@ const Sobre = () => {
         'Containerização de aplicações com Docker',
         'Desenvolvimento em ambientes Linux',
 
-        // Engenharia de software e resolução de problemas
-        'Depuração e análise de código',
-        'Identificação e correção de bugs',
-        'Investigação e resolução de problemas técnicos',
-        'Análise e otimização de código',
-        'Escrevendo código organizado e reutilizável',
-        'Aplicando boas práticas de programação',
+
 
         // Desenvolvimento profissional
         'Transformando ideias em soluções digitais',
