@@ -24,21 +24,52 @@ const Sobre = () => {
   useEffect(() => {
     const typed = new Typed(typedRef.current, {
       strings: [
-        'Desenvolvedor Web & UX Design',
-        'Desenvolvedor Front-end React',
-        'Desenvolvedor Full Stack',
-        'Desenvolvedor JavaScript',
-        'Desenvolvedor TypeScript',
-        'Criando interfaces modernas',
-        'Construindo aplicações web escaláveis',
-        'Apaixonado por tecnologia',
-        'Transformando ideias em soluções digitais',
+
+        // Identidade profissional
+        'Desenvolvedor Web em formação',
         'Estudante de Desenvolvimento de Software',
-        'React | Node.js | PHP',
-        'Explorando novas tecnologias',
-        'Focado em experiências digitais',
-        'Desenvolvendo projetos inovadores',
+        'Desenvolvimento Full Stack',
+        'FATEC | Desenvolvimento de Software Multiplataforma',
+
+        // Linguagens de programação
+        'Desenvolvimento com JavaScript',
+        'Desenvolvimento com TypeScript',
+        'Desenvolvimento com PHP',
+        'Programação em C',
+        'Programação em Java',
+        'Desenvolvimento com Python',
+        'Consultas e manipulação de dados com SQL',
+
+        // Desenvolvimento Web
+        'Desenvolvimento Front-end com React',
+        'Desenvolvimento Back-end com Node.js',
+        'Construção de aplicações web Full Stack',
+        'Desenvolvimento e integração de APIs REST',
+        'Criação de interfaces responsivas',
+        'Integração de aplicações com Supabase',
+
+        // Banco de dados e ferramentas
+        'Modelagem e gerenciamento de bancos de dados',
+        'Trabalhando com MySQL e PostgreSQL',
+        'Versionamento de código com Git e GitHub',
+        'Containerização de aplicações com Docker',
+        'Desenvolvimento em ambientes Linux',
+
+        // Engenharia de software e resolução de problemas
+        'Depuração e análise de código',
+        'Identificação e correção de bugs',
+        'Investigação e resolução de problemas técnicos',
+        'Análise e otimização de código',
+        'Escrevendo código organizado e reutilizável',
+        'Aplicando boas práticas de programação',
+
+        // Desenvolvimento profissional
+        'Transformando ideias em soluções digitais',
+        'Construindo aplicações web funcionais',
+        'Aprendizado contínuo em tecnologia',
+        'Explorando novas tecnologias e ferramentas'
       ],
+
       typeSpeed: 50,
       backSpeed: 30,
       backDelay: 1500,
@@ -105,7 +136,7 @@ const Sobre = () => {
           </div>
 
           <div className="hero-socials">
-        
+
             <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <img src={gitHub} alt="GitHub" className="social-github-hero" />
             </a>
