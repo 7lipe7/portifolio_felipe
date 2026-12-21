@@ -152,7 +152,6 @@ const FEATURED_PROJECT_NAMES = new Set([
   'veranto — Paisagismo Visual (PWA)',
   'Imobiliária Simplificada',
   'DinDin – Gestão Financeira',
-  'Renata Bordados',
   
 ])
 
