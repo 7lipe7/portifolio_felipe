@@ -115,7 +115,7 @@ const Sobre = () => {
 
           <h1>
             Olá, eu sou <em>Felipe Santana</em><br />
-            desenvolvedor <em>web &amp; UX</em>
+            Desenvolvedor Web Full Stack
           </h1>
 
           <div className="rotating-copy text-reveal">
@@ -123,9 +123,10 @@ const Sobre = () => {
           </div>
 
           <p className="text-reveal">
-            Desenvolvo interfaces digitais modernas e escaláveis, com foco em
-            experiência do usuário e código limpo. Apaixonado por tecnologia e
-            em transformar ideias em produtos que geram valor real.
+            Desenvolvedor web em formação, com foco em React, TypeScript,
+            Node.js e PHP. Desenvolvo aplicações Full Stack, integrando
+            interfaces, APIs REST e bancos de dados, com atenção à segurança,
+            organização e experiência do usuário.
           </p>
 
           <div className="hero-actions">
@@ -173,9 +174,18 @@ const Sobre = () => {
               Construo experiências <span>digitais</span> que funcionam
             </h2>
             <p className="lead">
-              Sou desenvolvedor web em formação, com foco em React para front-end
-              e Node.js/PHP para back-end. Gosto de construir aplicações
-              organizadas, escaláveis e de fácil manutenção.
+              Sou desenvolvedor web em formação, estudante de Desenvolvimento de
+              Software Multiplataforma na FATEC e técnico em Desenvolvimento de
+              Sistemas pela ETEC.
+            </p>
+            <p>
+              Tenho experiência prática no desenvolvimento de aplicações Full
+              Stack, trabalhando com React, TypeScript, Node.js, PHP e bancos de
+              dados relacionais.
+            </p>
+            <p>
+              Gosto de desenvolver soluções bem estruturadas, aplicando boas
+              práticas de programação, segurança e organização de código.
             </p>
             <p>
               Ao longo dos meus projetos, desenvolvi funcionalidades como
