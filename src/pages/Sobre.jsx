@@ -115,7 +115,7 @@ const Sobre = () => {
 
           <h1>
             Olá, eu sou <em>Felipe Santana</em><br />
-            Desenvolvedor Web Full Stack
+            Desenvolvedor Web <em>Full Stack </em>
           </h1>
 
           <div className="rotating-copy text-reveal">
