@@ -145,9 +145,10 @@ const FEATURED_PROJECT_NAMES = new Set([
   'Lari Amigurumi — Sistema Full Stack',
   'Amora Banho e Tosa — Sistema de Gestão',
   'veranto — Paisagismo Visual (PWA)',
+  'Imobiliária Simplificada',
   'DinDin – Gestão Financeira',
   'Renata Bordados',
-  'Imobiliária Simplificada',
+  
 ])
 
 const Repos = () => {
