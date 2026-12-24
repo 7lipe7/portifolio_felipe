@@ -141,10 +141,10 @@ const Sobre = () => {
           <div className="hero-socials">
 
             <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <img src={gitHub} alt="GitHub" className="social-github-hero" />
+              <img src={gitHub} alt="GitHub" className="social-github-hero" loading="lazy" />
             </a>
             <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <img src={linkedin} alt="LinkedIn" className="social-linkedin-hero" />
+              <img src={linkedin} alt="LinkedIn" className="social-linkedin-hero" loading="lazy" />
             </a>
           </div>
         </div>
