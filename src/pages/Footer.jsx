@@ -142,10 +142,10 @@ const Footer = () => {
             </p>
             <div className="footer-social">
               <a href="https://github.com/7lipe7" target="_blank" rel="noopener noreferrer" title="GitHub" className="footer-social-link">
-                <img src={githubIcon} alt="GitHub" className="footer-social-img" />
+                <img src={githubIcon} alt="GitHub" className="footer-social-img" loading="lazy" />
               </a>
               <a href="https://www.linkedin.com/in/felipe-santana-lopes-76ba77244/" target="_blank" rel="noopener noreferrer" title="LinkedIn" className="footer-social-link">
-                <img src={linkedinIcon} alt="LinkedIn" className="footer-social-img" />
+                <img src={linkedinIcon} alt="LinkedIn" className="footer-social-img" loading="lazy" />
               </a>
             </div>
           </div>

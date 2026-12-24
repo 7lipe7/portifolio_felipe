@@ -49,7 +49,7 @@ const Info = () => {
       <div className="skills-list">
         {habilidades.map((skill) => (
           <div key={skill.nome}>
-            <img src={skill.img} alt={skill.nome} />
+            <img src={skill.img} alt={skill.nome} loading="lazy" />
             {skill.nome}
             <span>Stack</span>
           </div>
