@@ -15,7 +15,9 @@ import docker from '../assets/docker.png'
 import figma from '../assets/figma.png'
 import '../pages/style/Info.css'
 
-const Info = () => {
+import { TEXTOS } from '../dados/textos.jsx'
+
+const ListaHabilidades = () => {
   const habilidades = [
     { nome: 'React', img: react },
     { nome: 'PHP', img: php },
@@ -34,24 +36,21 @@ const Info = () => {
   ]
 
   return (
-    <section className="skills-section" id="habilidades">
-      <div className="skills-intro">
-        <span className="section-label">Habilidades</span>
-        <h2>Minhas <span>ferramentas</span></h2>
+    <section className="secao-habilidades" id="habilidades">
+      <div className="introducao-habilidades">
+        <span className="rotulo-secao">{TEXTOS.habilidades.label}</span>
+        <h2>{TEXTOS.habilidades.titulo}</h2>
         <p>
-          Trabalho com uma stack moderna focada em JavaScript e TypeScript,
-          construindo interfaces com React e APIs com Node.js e PHP. Tenho
-          experiência com bancos de dados relacionais (MySQL, PostgreSQL),
-          ORM Prisma e ferramentas como Docker e Figma.
+          {TEXTOS.habilidades.descricao}
         </p>
       </div>
 
-      <div className="skills-list">
-        {habilidades.map((skill) => (
-          <div key={skill.nome}>
-            <img src={skill.img} alt={skill.nome} loading="lazy" />
-            {skill.nome}
-            <span>Stack</span>
+      <div className="lista-habilidades">
+        {habilidades.map((habilidade) => (
+          <div key={habilidade.nome}>
+            <img src={habilidade.img} alt={habilidade.nome} loading="lazy" />
+            {habilidade.nome}
+            <span>{TEXTOS.habilidades.labelStack}</span>
           </div>
         ))}
       </div>
@@ -59,4 +58,4 @@ const Info = () => {
   )
 }
 
-export default Info
+export default ListaHabilidades
