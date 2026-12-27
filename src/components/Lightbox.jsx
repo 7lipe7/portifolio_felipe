@@ -5,77 +5,77 @@ import "./Lightbox.css";
  * Lightbox reutilizável para visualização de imagens em tela cheia.
  *
  * @param {Object} props
- * @param {boolean} props.isOpen - Se o lightbox está aberto
- * @param {string[]} props.images - Lista de URLs/imports das imagens
- * @param {number} props.currentIndex - Índice da imagem atualmente exibida
- * @param {() => void} props.onClose - Função chamada ao fechar
- * @param {() => void} props.onPrev - Função chamada para imagem anterior
- * @param {() => void} props.onNext - Função chamada para próxima imagem
+ * @param {boolean} props.estaAberto - Se o lightbox está aberto
+ * @param {string[]} props.imagens - Lista de URLs/imports das imagens
+ * @param {number} props.indiceAtual - Índice da imagem atualmente exibida
+ * @param {() => void} props.onFechar - Função chamada ao fechar
+ * @param {() => void} props.onAnterior - Função chamada para imagem anterior
+ * @param {() => void} props.onProximo - Função chamada para próxima imagem
  */
 export default function Lightbox({
-  isOpen,
-  images = [],
-  currentIndex = 0,
-  onClose,
-  onPrev,
-  onNext,
+  estaAberto,
+  imagens = [],
+  indiceAtual = 0,
+  onFechar,
+  onAnterior,
+  onProximo,
 }) {
-  const handleKeyDown = useCallback(
+  const manipularTecla = useCallback(
     (e) => {
-      if (!isOpen) return;
+      if (!estaAberto) return;
       if (e.key === "Escape") {
-        onClose();
+        onFechar();
       } else if (e.key === "ArrowLeft") {
-        onPrev();
+        onAnterior();
       } else if (e.key === "ArrowRight") {
-        onNext();
+        onProximo();
       }
     },
-    [isOpen, onClose, onPrev, onNext]
+    [estaAberto, onFechar, onAnterior, onProximo]
   );
 
   useEffect(() => {
-    if (!isOpen) return;
-    document.addEventListener("keydown", handleKeyDown);
+    if (!estaAberto) return;
+    document.addEventListener("keydown", manipularTecla);
     document.body.style.overflow = "hidden";
     return () => {
-      document.removeEventListener("keydown", handleKeyDown);
+      document.removeEventListener("keydown", manipularTecla);
       document.body.style.overflow = "";
     };
-  }, [isOpen, handleKeyDown]);
+  }, [estaAberto, manipularTecla]);
 
-  if (!isOpen || images.length === 0) return null;
+  if (!estaAberto || imagens.length === 0) return null;
 
-  const handleBackdropClick = (e) => {
+  const manipularCliqueFundo = (e) => {
     // Fecha apenas se clicar no backdrop (fora do conteúdo da imagem)
     if (e.target === e.currentTarget) {
-      onClose();
+      onFechar();
     }
   };
 
   return (
     <div
-      className="lightbox-backdrop"
-      onClick={handleBackdropClick}
+      className="fundo-lightbox"
+      onClick={manipularCliqueFundo}
       role="dialog"
       aria-modal="true"
       aria-label="Visualizador de imagem em tela cheia"
     >
       <button
         type="button"
-        className="lightbox-close"
-        onClick={onClose}
+        className="botao-fechar-lightbox"
+        onClick={onFechar}
         aria-label="Fechar visualizador de imagem"
       >
         &times;
       </button>
 
-      <div className="lightbox-content" onClick={(e) => e.stopPropagation()}>
-        {images.length > 1 && (
+      <div className="conteudo-lightbox" onClick={(e) => e.stopPropagation()}>
+        {imagens.length > 1 && (
           <button
             type="button"
-            className="lightbox-nav lightbox-prev"
-            onClick={onPrev}
+            className="navegacao-lightbox navegacao-anterior"
+            onClick={onAnterior}
             aria-label="Imagem anterior"
           >
             &#10094;
@@ -83,27 +83,27 @@ export default function Lightbox({
         )}
 
         <img
-          className="lightbox-img"
-          src={images[currentIndex]}
+          className="imagem-lightbox"
+          src={imagens[indiceAtual]}
           alt="Visualização ampliada da imagem do projeto"
           loading="lazy"
           decoding="async"
         />
 
-        {images.length > 1 && (
+        {imagens.length > 1 && (
           <button
             type="button"
-            className="lightbox-nav lightbox-next"
-            onClick={onNext}
+            className="navegacao-lightbox navegacao-proxima"
+            onClick={onProximo}
             aria-label="Próxima imagem"
           >
             &#10095;
           </button>
         )}
 
-        {images.length > 1 && (
-          <span className="lightbox-counter" aria-hidden="true">
-            {currentIndex + 1} / {images.length}
+        {imagens.length > 1 && (
+          <span className="contador-lightbox" aria-hidden="true">
+            {indiceAtual + 1} / {imagens.length}
           </span>
         )}
       </div>
