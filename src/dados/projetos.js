@@ -67,7 +67,7 @@ export const PROJETOS = [
     nome: 'veranto — Paisagismo Visual (PWA)',
     descricao: 'Plataforma web de paisagismo que permite criar projetos visuais a partir de fotografias reais de jardins, quintais, fachadas e varandas. Editor interativo no qual o usuário adiciona, arrasta, redimensiona, gira, duplica e exclui plantas e elementos decorativos sobre a foto. Desenvolvido como PWA instalável, com edição offline, salvamento automático em IndexedDB, sincronização na nuvem com Supabase e exportação da composição como imagem PNG.',
     tecnologias: 'React 19 | TypeScript | Vite | React Konva | Zustand | Supabase | PWA',
-    url: 'https://github.com/7lipe7/Veranto/releases/tag/v1.0.0',
+    url: 'https://github.com/7lipe7/Veranto/',
     imagens: [veranto1, veranto2, veranto3, veranto4, veranto5, veranto6, veranto7, veranto8, veranto9, veranto10],
   },
   {
