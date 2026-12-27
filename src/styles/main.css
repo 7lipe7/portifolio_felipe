@@ -49,13 +49,13 @@ button {
   outline-offset: 2px;
 }
 
-.site-shell {
+.casca-site {
   min-height: 100vh;
   width: 100%;
   overflow-x: hidden;
 }
 
-.site-header {
+.cabecalho-site {
   position: fixed;
   z-index: 50;
   top: 0;
