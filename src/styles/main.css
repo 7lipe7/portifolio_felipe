@@ -69,14 +69,14 @@ button {
   transition: 0.3s ease;
 }
 
-.site-header.is-scrolled {
+.cabecalho-site.rolado {
   height: 68px;
   background: rgba(243, 241, 233, 0.88);
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(16px);
 }
 
-.brand {
+.marca {
   font-size: 24px;
   font-weight: 800;
   letter-spacing: -1.5px;
