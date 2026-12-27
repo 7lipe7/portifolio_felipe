@@ -28,17 +28,17 @@ const CatalogoProjetos = () => {
     : PROJETOS.filter((projeto) => NOMES_PROJETOS_DESTAQUE.has(projeto.nome))
 
   return (
-    <section className="projetos" id="projetos">
-      <div className="secao">
-        <span className="rotulo-secao">Trabalhos</span>
+    <section className="projects" id="projetos">
+      <div className="section">
+        <span className="section-label">Trabalhos</span>
 
-        <div className="cabecalho-secao">
+        <div className="section-heading">
           <div>
             <h2>Meus <span>Projetos</span></h2>
           </div>
           <button
             type="button"
-            className="projetos-alternar"
+            className="projects-toggle"
             aria-expanded={mostrarTodos}
             aria-controls="grade-projetos"
             onClick={() => setMostrarTodos((s) => !s)}
@@ -47,11 +47,11 @@ const CatalogoProjetos = () => {
           </button>
         </div>
 
-        <div className="grade-projetos" id="grade-projetos">
+        <div className="project-grid" id="grade-projetos">
           {projetosVisiveis.map((projeto, indice) => (
-            <div className="card-projeto" key={projeto.nome}>
-              <div className="imagem-projeto">
-                <div className="barra-navegador">
+            <div className="project-card" key={projeto.nome}>
+              <div className="project-image">
+                <div className="browser-bar">
                   <i />
                   <i />
                   <i />
@@ -63,12 +63,12 @@ const CatalogoProjetos = () => {
                     alt={`${projeto.nome} - capa`}
                     loading="lazy"
                     onClick={() => abrirLightbox(projeto.imagens, 0)}
-                    className="imagem-projeto-zoom"
+                    className="project-img-zoom"
                   />
                 )}
                 <button
                   type="button"
-                  className="abrir-projeto"
+                  className="open-project"
                   aria-label="Abrir projeto"
                   onClick={() => window.open(projeto.url, '_blank', 'noopener,noreferrer')}
                 >
@@ -76,13 +76,13 @@ const CatalogoProjetos = () => {
                 </button>
               </div>
 
-              <div className="info-projeto">
-                <div className="numero-projeto">{indice + 1}</div>
+              <div className="project-info">
+                <div className="project-number">{indice + 1}</div>
                 <div>
-                  <div className="tipo-projeto">{projeto.tecnologias}</div>
+                  <div className="project-type">{projeto.tecnologias}</div>
                   <h3>{projeto.nome}</h3>
                   <p>{projeto.descricao}</p>
-                  <div className="pilha-tecnologica">
+                  <div className="stack">
                     {projeto.tecnologias.split(' | ').map((tecnologia, i) => (
                       <span key={i}>{tecnologia}</span>
                     ))}

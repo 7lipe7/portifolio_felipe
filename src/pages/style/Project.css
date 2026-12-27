@@ -15,7 +15,7 @@
 }
 
 .title span {
-    background: linear-gradient(orange);
+    background: linear-gradient(135deg, #ff8c00, #ffd000);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -139,7 +139,7 @@
 }
 
 .repo-gallery-track::-webkit-scrollbar-thumb {
-    background: linear-gradient( orange);
+    background: linear-gradient(135deg, #ff8c00, #ffd000);
     border: none;
     border-radius: 10px;
 }
@@ -172,7 +172,7 @@
 .repo-link {
     display: inline-block;
     color: white;
-    background:linear-gradient( orange);
+    background: linear-gradient(135deg, #ff8c00, #ffd000);
     border: none;
     padding: 10px 20px;
     border-radius: 8px;

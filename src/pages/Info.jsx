@@ -36,16 +36,16 @@ const ListaHabilidades = () => {
   ]
 
   return (
-    <section className="secao-habilidades" id="habilidades">
-      <div className="introducao-habilidades">
-        <span className="rotulo-secao">{TEXTOS.habilidades.label}</span>
+    <section className="skills-section" id="habilidades">
+      <div className="skills-intro">
+        <span className="section-label">{TEXTOS.habilidades.label}</span>
         <h2>{TEXTOS.habilidades.titulo}</h2>
         <p>
           {TEXTOS.habilidades.descricao}
         </p>
       </div>
 
-      <div className="lista-habilidades">
+      <div className="skills-list">
         {habilidades.map((habilidade) => (
           <div key={habilidade.nome}>
             <img src={habilidade.img} alt={habilidade.nome} loading="lazy" />

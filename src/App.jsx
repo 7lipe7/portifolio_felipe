@@ -12,7 +12,7 @@ const SecaoLazy = ({ children, fallback = null }) => (
 
 function App() {
   return (
-    <div className="casca-site">
+    <div className="site-shell">
       <Nav />
       <Sobre />
       <SecaoLazy>

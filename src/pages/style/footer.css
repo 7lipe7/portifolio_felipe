@@ -1,12 +1,14 @@
 /* ================== FORMULÁRIO DE CONTATO ================== */
-.contact-form-section {
+.contact-form-section,
+.secao-formulario-contato {
   padding: 60px 24px 100px;
   max-width: 1192px;
   margin: 0 auto;
   width: 100%;
 }
 
-.contact-form-inner {
+.contact-form-inner,
+.conteudo-formulario-contato {
   padding: 60px 8%;
   text-align: center;
   max-width: 700px;
@@ -14,12 +16,14 @@
   width: 100%;
 }
 
-.contact-form-section h2 {
+.contact-form-section h2,
+.secao-formulario-contato h2 {
   font-size: clamp(32px, 5vw, 48px);
   margin-bottom: 20px;
 }
 
-.contact-form {
+.contact-form,
+.formulario-contato {
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -27,19 +31,22 @@
   min-width: 0;
 }
 
-.form-group {
+.form-group,
+.grupo-formulario {
   display: flex;
   flex-direction: column;
   gap: 6px;
 }
 
-.form-group label {
+.form-group label,
+.grupo-formulario label {
   font-weight: 600;
   font-size: 14px;
   color: #43513f;
 }
 
-.form-input {
+.form-input,
+.entrada-formulario {
   width: 100%;
   padding: 12px 16px;
   border: 1px solid rgba(23, 32, 25, 0.28);
@@ -49,7 +56,8 @@
   background: #fff;
 }
 
-.form-textarea {
+.form-textarea,
+.area-texto-formulario {
   width: 100%;
   padding: 12px 16px;
   border: 1px solid rgba(23, 32, 25, 0.28);
@@ -60,12 +68,14 @@
   resize: vertical;
 }
 
-.submit-btn {
+.submit-btn,
+.botao-enviar {
   align-self: flex-start;
   padding: 14px 32px;
 }
 
-.form-status-success {
+.form-status-success,
+.status-formulario-sucesso {
   margin-top: 10px;
   padding: 12px;
   border-radius: 6px;
@@ -75,7 +85,8 @@
   border: 1px solid #668020;
 }
 
-.form-status-error {
+.form-status-error,
+.status-formulario-erro {
   margin-top: 10px;
   padding: 12px;
   border-radius: 6px;
@@ -104,7 +115,20 @@ footer {
   gap: 24px;
 }
 
+.conteudo-rodape {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
 .footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.marca-rodape {
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -116,12 +140,34 @@ footer {
   margin: 0;
 }
 
+.copia-rodape {
+  color: var(--muted);
+  font-size: 11px;
+  margin: 0;
+}
+
 .footer-social {
   display: flex;
   gap: 12px;
 }
 
+.redes-rodape {
+  display: flex;
+  gap: 12px;
+}
+
 .footer-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  transition: 0.2s;
+}
+
+.link-rede-rodape {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -138,7 +184,20 @@ footer {
   transform: translateY(-2px);
 }
 
+.link-rede-rodape:hover {
+  background: var(--lime);
+  border-color: var(--lime);
+  transform: translateY(-2px);
+}
+
 .footer-social-img {
+  width: 38px;
+  height: 38px;
+  background-color: #172019;
+  border-radius: 50%;
+}
+
+.imagem-rede-rodape {
   width: 38px;
   height: 38px;
   background-color: #172019;
@@ -151,13 +210,34 @@ footer {
   flex-wrap: wrap;
 }
 
+.links-rodape {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
 .footer-link-group {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
+.grupo-link-rodape {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .footer-link-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.titulo-link-rodape {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -173,17 +253,30 @@ footer {
   transition: 0.2s;
 }
 
+.grupo-link-rodape a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
 .footer-link-group a:hover {
+  color: #68a600;
+}
+
+.grupo-link-rodape a:hover {
   color: #68a600;
 }
 
 /* ================== RESPONSIVO ================== */
 @media (max-width: 768px) {
-  .contact-form-section {
+  .contact-form-section,
+  .secao-formulario-contato {
     padding: 48px 16px 70px;
   }
 
-  .contact-form-inner {
+  .contact-form-inner,
+  .conteudo-formulario-contato {
     padding: 0;
   }
 
@@ -192,18 +285,21 @@ footer {
     gap: 24px;
   }
 
-  .footer-links {
+  .footer-links,
+  .links-rodape {
     flex-direction: column;
     gap: 24px;
   }
 
-  .footer-link-group {
+  .footer-link-group,
+  .grupo-link-rodape {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 20px;
   }
 
-  .footer-link-title {
+  .footer-link-title,
+  .titulo-link-rodape {
     min-width: 100px;
   }
 }
@@ -213,16 +309,19 @@ footer {
     padding: 32px 20px 30px;
   }
 
-  .footer-link-group {
+  .footer-link-group,
+  .grupo-link-rodape {
     flex-direction: column;
     gap: 10px;
   }
 
-  .footer-link-title {
+  .footer-link-title,
+  .titulo-link-rodape {
     min-width: auto;
   }
 
-  .footer-links {
+  .footer-links,
+  .links-rodape {
     gap: 20px;
   }
 }

@@ -1,5 +1,6 @@
 /* Lightbox - visualizador de imagem em tela cheia */
-.lightbox-backdrop {
+.lightbox-backdrop,
+.fundo-lightbox {
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.92);
@@ -13,7 +14,8 @@
   outline: none;
 }
 
-.lightbox-close {
+.lightbox-close,
+.botao-fechar-lightbox {
   position: absolute;
   top: 14px;
   right: 14px;
@@ -35,18 +37,21 @@
   padding: 0;
 }
 
-.lightbox-close:hover {
+.lightbox-close:hover,
+.botao-fechar-lightbox:hover {
   background: rgba(255, 255, 255, 0.22);
   border-color: rgba(255, 255, 255, 0.5);
   transform: scale(1.05);
 }
 
-.lightbox-close:focus-visible {
+.lightbox-close:focus-visible,
+.botao-fechar-lightbox:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: 3px;
 }
 
-.lightbox-content {
+.lightbox-content,
+.conteudo-lightbox {
   position: relative;
   display: flex;
   align-items: center;
@@ -56,7 +61,8 @@
   width: 100%;
 }
 
-.lightbox-img {
+.lightbox-img,
+.imagem-lightbox {
   display: block;
   max-width: 92vw;
   max-height: 88vh;
@@ -68,7 +74,8 @@
   animation: lightboxZoomIn 0.3s ease;
 }
 
-.lightbox-nav {
+.lightbox-nav,
+.navegacao-lightbox {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -91,26 +98,31 @@
   padding: 0;
 }
 
-.lightbox-nav:hover {
+.lightbox-nav:hover,
+.navegacao-lightbox:hover {
   background: rgba(255, 255, 255, 0.22);
   border-color: rgba(255, 255, 255, 0.5);
   transform: translateY(-50%) scale(1.08);
 }
 
-.lightbox-nav:focus-visible {
+.lightbox-nav:focus-visible,
+.navegacao-lightbox:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: 3px;
 }
 
-.lightbox-prev {
+.lightbox-prev,
+.navegacao-anterior {
   left: 18px;
 }
 
-.lightbox-next {
+.lightbox-next,
+.navegacao-proxima {
   right: 18px;
 }
 
-.lightbox-counter {
+.lightbox-counter,
+.contador-lightbox {
   margin-top: 14px;
   color: #bbbbbb;
   font-size: 0.95rem;
@@ -140,11 +152,13 @@
 
 /* Ajustes para telas pequenas */
 @media (max-width: 768px) {
-  .lightbox-backdrop {
+  .lightbox-backdrop,
+  .fundo-lightbox {
     padding: 12px;
   }
 
-  .lightbox-close {
+  .lightbox-close,
+  .botao-fechar-lightbox {
     top: 10px;
     right: 10px;
     width: 40px;
@@ -152,26 +166,31 @@
     font-size: 24px;
   }
 
-  .lightbox-nav {
+  .lightbox-nav,
+  .navegacao-lightbox {
     width: 44px;
     height: 44px;
     font-size: 22px;
   }
 
-  .lightbox-prev {
+  .lightbox-prev,
+  .navegacao-anterior {
     left: 8px;
   }
 
-  .lightbox-next {
+  .lightbox-next,
+  .navegacao-proxima {
     right: 8px;
   }
 
-  .lightbox-img {
+  .lightbox-img,
+  .imagem-lightbox {
     max-width: 96vw;
     max-height: 82vh;
   }
 
-  .lightbox-counter {
+  .lightbox-counter,
+  .contador-lightbox {
     font-size: 0.85rem;
   }
 }
