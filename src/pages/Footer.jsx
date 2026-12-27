@@ -5,7 +5,7 @@ import githubIcon from '../assets/icons8-github-96.png'
 import linkedinIcon from '../assets/icons8-linkedin-96.png'
 import '../pages/style/footer.css'
 
-import { TEXTOS } from '../dados/textos.jsx'
+import { TEXTOS } from '../dados/textos.js'
 
 const Rodape = () => {
   const refFormulario = useRef()

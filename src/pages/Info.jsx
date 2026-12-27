@@ -15,7 +15,7 @@ import docker from '../assets/docker.png'
 import figma from '../assets/figma.png'
 import '../pages/style/Info.css'
 
-import { TEXTOS } from '../dados/textos.jsx'
+import { TEXTOS } from '../dados/textos.js'
 
 const ListaHabilidades = () => {
   const habilidades = [

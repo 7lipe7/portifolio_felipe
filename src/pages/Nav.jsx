@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react'
 import '../pages/style/Nav.css'
 import cvFile from '../assets/Currículo Felipe Santana.pdf'
 
-import { TEXTOS } from '../dados/textos.jsx'
+import { TEXTOS } from '../dados/textos.js'
 
 const rolarParaSecao = (id) => {
   const elemento = document.getElementById(id)

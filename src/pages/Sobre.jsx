@@ -5,7 +5,7 @@ import gitHub from '../assets/icons8-github-96.png'
 import linkedin from '../assets/icons8-linkedin-96.png'
 import '../pages/style/Sobre.css'
 
-import { TEXTOS } from '../dados/textos.jsx'
+import { TEXTOS } from '../dados/textos.js'
 
 const rolarParaSecao = (id) => {
   const elemento = document.getElementById(id)

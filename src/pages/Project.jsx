@@ -2,7 +2,7 @@ import { useState } from 'react'
 import Lightbox from '../components/Lightbox.jsx'
 import '../pages/style/Project.css'
 
-import { PROJETOS, NOMES_PROJETOS_DESTAQUE } from '../dados/projetos.jsx'
+import { PROJETOS, NOMES_PROJETOS_DESTAQUE } from '../dados/projetos.js'
 
 const CatalogoProjetos = () => {
   const [mostrarTodos, setMostrarTodos] = useState(false)
