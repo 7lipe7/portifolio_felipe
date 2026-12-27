@@ -36,15 +36,6 @@ const CatalogoProjetos = () => {
           <div>
             <h2>Meus <span>Projetos</span></h2>
           </div>
-          <button
-            type="button"
-            className="projects-toggle"
-            aria-expanded={mostrarTodos}
-            aria-controls="grade-projetos"
-            onClick={() => setMostrarTodos((s) => !s)}
-          >
-            {mostrarTodos ? 'Ver menos projetos' : 'Ver mais projetos'}
-          </button>
         </div>
 
         <div className="project-grid" id="grade-projetos">
@@ -92,6 +83,16 @@ const CatalogoProjetos = () => {
             </div>
           ))}
         </div>
+
+        <button
+          type="button"
+          className="projects-toggle"
+          aria-expanded={mostrarTodos}
+          aria-controls="grade-projetos"
+          onClick={() => setMostrarTodos((s) => !s)}
+        >
+          {mostrarTodos ? 'Ver menos projetos' : 'Ver mais projetos'}
+        </button>
       </div>
 
       {lightbox && (

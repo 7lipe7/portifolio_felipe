@@ -38,6 +38,8 @@
 }
 
 .projects-toggle {
+    display: block;
+    margin: 32px 0 0 auto;
     color: rgb(0, 0, 0);
     background: var(--lime);
     border: 1px solid  var(--lime);
@@ -46,12 +48,21 @@
     font: inherit;
     font-weight: 600;
     cursor: pointer;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition:
+        transform 0.95s cubic-bezier(0.16, 1, 0.3, 1),
+        box-shadow 0.55s ease,
+        filter 0.55s ease;
 }
 
 .projects-toggle:hover {
-    transform: translateY(-2px);
+    transform: translateY(-3px) scale(1.02);
     box-shadow: 0 4px 16px rgba(255, 165, 0, 0.3);
+    filter: brightness(1.04);
+}
+
+.projects-toggle:active {
+    transform: translateY(0) scale(0.98);
+    box-shadow: 0 2px 8px rgba(255, 165, 0, 0.2);
 }
 
 .projects-toggle:focus-visible {
