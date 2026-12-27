@@ -610,6 +610,22 @@ h1 em,
   margin-top: 80px;
 }
 
+.project-card-reveal {
+  animation: project-card-reveal 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes project-card-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .project-image {
   position: relative;
   display: block;

@@ -40,7 +40,10 @@ const CatalogoProjetos = () => {
 
         <div className="project-grid" id="grade-projetos">
           {projetosVisiveis.map((projeto, indice) => (
-            <div className="project-card" key={projeto.nome}>
+            <div
+              className={`project-card${mostrarTodos && !NOMES_PROJETOS_DESTAQUE.has(projeto.nome) ? ' project-card-reveal' : ''}`}
+              key={projeto.nome}
+            >
               <div className="project-image">
                 <div className="browser-bar">
                   <i />
