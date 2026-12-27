@@ -60,7 +60,8 @@ const Rodape = () => {
           </span>
 
           <h2>
-            {TEXTOS.contato.titulo}
+            {TEXTOS.contato.titulo.antes}
+            <em>{TEXTOS.contato.titulo.destaque}</em>
           </h2>
 
           <p>

@@ -159,7 +159,9 @@ const Sobre = () => {
           <div className="copia-sobre">
             <span className="rotulo-secao">{TEXTOS.sobre.sobrelabel}</span>
             <h2>
-              {TEXTOS.sobre.titulo}
+              {TEXTOS.sobre.titulo.antes}
+              <span>{TEXTOS.sobre.titulo.destaque}</span>
+              {TEXTOS.sobre.titulo.depois}
             </h2>
             <p className="destaque">
               {TEXTOS.sobre.lead}

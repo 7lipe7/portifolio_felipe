@@ -39,7 +39,10 @@ const ListaHabilidades = () => {
     <section className="skills-section" id="habilidades">
       <div className="skills-intro">
         <span className="section-label">{TEXTOS.habilidades.label}</span>
-        <h2>{TEXTOS.habilidades.titulo}</h2>
+        <h2>
+          {TEXTOS.habilidades.titulo.antes}
+          <span>{TEXTOS.habilidades.titulo.destaque}</span>
+        </h2>
         <p>
           {TEXTOS.habilidades.descricao}
         </p>

@@ -14,7 +14,11 @@ export const TEXTOS = {
   },
   sobre: {
     sobrelabel: 'Sobre mim',
-    titulo: 'Construo experiências <span>digitais</span> que funcionam',
+    titulo: {
+      antes: 'Construo experiências ',
+      destaque: 'digitais',
+      depois: ' que funcionam',
+    },
     lead: 'Sou desenvolvedor web em formação, estudante de Desenvolvimento de Software Multiplataforma na FATEC e técnico em Desenvolvimento de Sistemas pela ETEC.',
     paragrafo1: 'Tenho experiência prática no desenvolvimento de aplicações Full Stack, trabalhando com React, TypeScript, Node.js, PHP e bancos de dados relacionais.',
     paragrafo2: 'Gosto de desenvolver soluções bem estruturadas, aplicando boas práticas de programação, segurança e organização de código.',
@@ -30,7 +34,10 @@ export const TEXTOS = {
   },
   habilidades: {
     label: 'Habilidades',
-    titulo: 'Minhas <span>ferramentas</span>',
+    titulo: {
+      antes: 'Minhas ',
+      destaque: 'ferramentas',
+    },
     descricao: 'Trabalho com uma stack moderna focada em JavaScript e TypeScript, construindo interfaces com React e APIs com Node.js e PHP. Tenho experiência com bancos de dados relacionais (MySQL, PostgreSQL), ORM Prisma e ferramentas como Docker e Figma.',
     labelStack: 'Stack',
   },
@@ -44,7 +51,10 @@ export const TEXTOS = {
   },
   contato: {
     label: 'Entre em contato',
-    titulo: 'Vamos <em>conversar</em>',
+    titulo: {
+      antes: 'Vamos ',
+      destaque: 'conversar',
+    },
     descricao: 'Estou aberto a novos projetos, parcerias e oportunidades. Manda uma mensagem — respondo em até 24h.',
     button: 'Enviar mensagem',
     formulario: 'Envie uma mensagem',
