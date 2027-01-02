@@ -38,7 +38,7 @@ export const TEXTOS = {
       antes: 'Minhas ',
       destaque: 'ferramentas',
     },
-    descricao: 'Trabalho com uma stack moderna focada em JavaScript e TypeScript, construindo interfaces com React e APIs com Node.js e PHP. Tenho experiência com bancos de dados relacionais (MySQL, PostgreSQL), ORM Prisma e ferramentas como Docker e Figma.',
+    descricao: 'Trabalho com uma stack moderna focada em JavaScript e TypeScript, desenvolvendo interfaces com React e APIs utilizando Node.js e PHP. Tenho conhecimentos em bancos de dados relacionais, como MySQL e PostgreSQL, ORM Prisma e ferramentas como Docker e Figma. Também possuo conhecimentos em testes automatizados, resolução de problemas e análise crítica, buscando desenvolver soluções eficientes, organizadas e de qualidade..',
     labelStack: 'Stack',
   },
   projetos: {
